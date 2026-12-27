@@ -11,8 +11,9 @@ I mostly work with math and AI and systems engineering.
 
 Connect with me!
 <nav>
-  [${\color{#E63946}\textsf{LinkedIn}}$](https://example.com)
-  <span>//</span>
+  <a href="https://www.linkedin.com/in/tasneemelh">LinkedIn</a>
+  <span>/</span>
   <a href="https://www.instagram.com/tasneemelh">Instagram</a>
-  <span>//</span>
+  <span>/</span>
   <a href="https://www.leetcode.com/u/tasneemhashmi">LeetCode</a>
+</nav>
