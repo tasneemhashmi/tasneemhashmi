@@ -10,6 +10,12 @@ I'm a comp sci engineering undergraduate studying to be AI and software engineer
 <br>
 I mostly work with math and AI and systems engineering.
 
+### projects
+⌙ **tinyGPT**
+a miniature LLM
+⌙ **spectral graph clustering**
+a clustering algorithm 
+
 <div align="center">
   <nav>
     <a href="https://www.linkedin.com/in/tasneemelh">LinkedIn</a>
@@ -17,3 +23,5 @@ I mostly work with math and AI and systems engineering.
     <a href="https://www.instagram.com/tasneemelh">Instagram</a>
   </nav>
 </div>
+
+
