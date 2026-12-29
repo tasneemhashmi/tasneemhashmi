@@ -11,11 +11,9 @@ I'm a comp sci engineering undergraduate studying to be AI and software engineer
 I mostly work with math and AI and systems engineering.
 
 ### projects
-⌙ **tinyGPT**
-a miniature LLM
+⌙ **tinyGPT** | a miniature LLM
 <br>
-⌙ **spectral graph clustering**
-a clustering algorithm 
+⌙ **spectral graph clustering** | a clustering algorithm 
 
 <div align="center">
   <nav>
