@@ -13,6 +13,7 @@ I mostly work with math and AI and systems engineering.
 ### projects
 ⌙ **tinyGPT**
 a miniature LLM
+<br>
 ⌙ **spectral graph clustering**
 a clustering algorithm 
 
